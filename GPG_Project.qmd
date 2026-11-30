@@ -159,7 +159,7 @@ education_trend_df$education <-
     education_trend_df$education, 
     levels = education_levels
     )
-education_trend_df
+head(education_trend_df, 6)
 ```
 
 ```{r}
@@ -289,7 +289,7 @@ sexes <- c(
   'female'
   )
 yr_chars <- as.character(2020:2024)
-raw
+str(raw[['2024']], vec.len = 3)
 yr_chars
 ```
 
@@ -317,7 +317,7 @@ for (yr in yr_chars) {
   }
 }
 earnings_df <- bind_rows(rows)
-earnings_df
+head(earnings_df)
 ```
 
 ```{r}
@@ -812,7 +812,7 @@ reg_df$edu <- factor(
   )
 )
 
-reg_df
+head(reg_df)
 ```
 
 ### 2) Main Model
